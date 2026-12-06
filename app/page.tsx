@@ -7,17 +7,10 @@ import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
 
 export default function Home() {
-  return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <About />
-        <Skills />
-        <Projects />
-        <Contact />
-      </main>
-      <Footer />
-    </>
-  )
+  return <>
+    <a className="skip" href="#main">Skip to content</a>
+    <Navbar />
+    <main id="main"><Hero /><Projects /><About /><Skills /><Contact /></main>
+    <Footer />
+  </>
 }
